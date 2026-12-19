@@ -216,14 +216,29 @@ body {
     filter: blur(55px);
 }
 
+
+
+/* Blend photo on all four edges */
 .home-image img {
-    position: relative;
-    z-index: 1;
-    width: 125%;
-    height: 100%;
+    width: 100%;
+    height: auto;
+    max-height: 550px;
     object-fit: contain;
-    object-position: center bottom;
+    filter: none;
+
+    -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0%, black 14%, black 72%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+
+    mask-image:
+        linear-gradient(to bottom, transparent 0%, black 14%, black 72%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
 }
+
+
 
 /* FOOTER */
 footer {
@@ -377,22 +392,44 @@ footer {
     box-shadow: 0 8px 25px #00cfff55;
 }
 
+
 .home-image {
-    width: 360px;
-    height: 420px;
-    flex-shrink: 0;
-    border-radius: 48% 48% 20% 20%;
-    overflow: hidden;
-    border: 4px solid #00cfff;
-    box-shadow: 0 0 35px #008cff88;
+    width: 420px;
+    height: auto;
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
 }
 
+/* Blend photo on all four edges */
 .home-image img {
     width: 100%;
-    height: 100%;
+    height: auto;
+    max-height: 550px;
     object-fit: contain;
-    object-position: center bottom;
+    filter: none;
+
+    -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0%, black 14%, black 72%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+
+    mask-image:
+        linear-gradient(to bottom, transparent 0%, black 14%, black 72%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
 }
+
+
+
 
 
 
@@ -536,3 +573,69 @@ footer {
         white-space: nowrap;
     }
 }
+
+/* Photo blends with Home Page background */
+.home-image {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    overflow: hidden;
+    height: auto;
+}
+
+.home-image img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    filter: none;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 72%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black 72%,
+        transparent 100%
+    );
+}
+
+@media (max-width: 650px) {
+    .home-image {
+        width: min(340px, 90vw);
+        height: auto;
+    }
+}
+
+/* Smooth blend on all four sides */
+.home-image img {
+    -webkit-mask-image: radial-gradient(
+        ellipse 65% 65% at center,
+        black 48%,
+        transparent 100%
+    );
+
+    mask-image: radial-gradient(
+        ellipse 65% 65% at center,
+        black 48%,
+        transparent 100%
+    );
+}
+
+@media (max-width: 650px) {
+    .home-buttons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .home-buttons .btn {
+        padding: 12px 15px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+}
+
