@@ -1,20 +1,22 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Skills | Pradeep - Digital Marketing & Web Development</title>
 
-<meta name="description" content="Explore Pradeep's skills in Digital Marketing, SEO, Google Ads, Meta Ads, HTML, CSS and Microsoft Office.">
+    <title>My Skills | Pradeep - Digital Marketing & Web Development</title>
+    <meta name="description" content="Explore Pradeep's skills in Digital Marketing, SEO, HTML, CSS, Microsoft Office and Communication.">
+
     <link rel="stylesheet" href="skills.css">
- <link rel="icon" href="data:,">
+    <link rel="icon" href="data:,">
 </head>
 <body>
 
-    <nav>
-        <h2>Pradeep<span>.</span></h2>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Pradeep<span>.</span></a>
+
         <div class="nav-links">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
@@ -22,53 +24,99 @@
             <a href="projects.html">Projects</a>
             <a href="contact.html">Contact</a>
         </div>
+
+        <a href="contact.html" class="talk-btn">Let's Talk</a>
     </nav>
+
     <main>
-    <section class="skills-section">
 
-        <p class="subtitle">MY EXPERTISE</p>
+        <!-- HERO SECTION -->
+        <section class="skills-hero">
 
-        <h1>My <span>Skills</span></h1>
+            <div class="hero-text">
+                <p class="subtitle">MY EXPERTISE ━</p>
 
-        <p class="description">
-            Here are the skills and tools I have learned.
-        </p>
+                <h1>My <span>Skills</span></h1>
 
-        <div class="skills-container">
+                <p class="hero-description">
+                    Here are the key skills and tools I have learned
+                    and continuously improving to grow in
+                    Digital Marketing and Web Development.
+                </p>
 
-            <a href="digitalmarketing.html" class="skill-box purple">
-                <h2>Digital Marketing</h2>
-                <p>SEO, Google Ads, Meta Ads</p>
-            </a>
+                <a href="#skills-list" class="explore-btn">
+                    Explore Skills →
+                </a>
+            </div>
 
-            <a href="html.html" class="skill-box blue">
-                <h2>HTML</h2>
-                <p>Building web page structure</p>
-            </a>
+            <div class="hero-visual">
+                <div class="visual-glow"></div>
 
-            <a href="css.html" class="skill-box green">
-                <h2>CSS</h2>
-                <p>Modern web page design</p>
-            </a>
+                <div class="laptop">
+                    <div class="laptop-screen">
+                        <span>&lt;/&gt;</span>
+                    </div>
+                    <div class="laptop-base"></div>
+                </div>
 
-            <a href="microsoft.html" class="skill-box orange">
-                <h2>Microsoft Office</h2>
-                <p>Word, Excel, PowerPoint</p>
-            </a>
+                <div class="floating-code code-one">&lt;HTML&gt;</div>
+                <div class="floating-code code-two">SEO ✦</div>
+                <div class="floating-code code-three">{ CSS }</div>
+            </div>
 
-            <a href="communication.html" class="skill-box pink">
-                <h2>Communication</h2>
-                <p>Speaking and presentation</p>
-            </a>
+        </section>
 
+        <!-- SKILLS SECTION -->
+        <section class="skills-section" id="skills-list">
+
+            <div class="skills-container">
+
+                <a href="digitalmarketing.html" class="skill-box marketing">
+                    <div class="skill-icon">📢</div>
+                    <h2>Digital Marketing</h2>
+                    <p>SEO, Google Ads, Meta Ads & Analytics</p>
+                    <span class="skill-arrow">View Details →</span>
+                </a>
+
+                <a href="html.html" class="skill-box html">
+                    <div class="skill-icon">💻</div>
+                    <h2>HTML</h2>
+                    <p>Building modern web page structure</p>
+                    <span class="skill-arrow">View Details →</span>
+                </a>
+
+                <a href="css.html" class="skill-box css">
+                    <div class="skill-icon">🎨</div>
+                    <h2>CSS</h2>
+                    <p>Responsive and creative web design</p>
+                    <span class="skill-arrow">View Details →</span>
+                </a>
+
+                <a href="microsoft.html" class="skill-box microsoft">
+                    <div class="skill-icon">📊</div>
+                    <h2>Microsoft Office</h2>
+                    <p>Word, Excel and PowerPoint</p>
+                    <span class="skill-arrow">View Details →</span>
+                </a>
+
+                <a href="communication.html" class="skill-box communication">
+                    <div class="skill-icon">💬</div>
+                    <h2>Communication</h2>
+                    <p>Speaking, writing and presentation</p>
+                    <span class="skill-arrow">View Details →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- BOTTOM BUTTONS -->
+        <div class="back-home">
+            <a href="about.html">← Back to About</a>
+            <a href="projects.html">Explore Projects →</a>
         </div>
 
-    </section>
     </main>
-<div class="back-home">
-    <a href="about.html">← Back to About</a>
-     <a href="projects.html">Explore Projects →</a>
-</div>
 
 </body>
 </html>
